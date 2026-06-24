@@ -2,4 +2,73 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  /* border: red dotted 2px; */
+}
+body {
+  font-family: Roboto, "Times New Roman", Times, serif;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  display: flex;
+  padding: 20px 0px;
+}
+
+.logo {
+  margin-right: auto;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding-right: 50px;
+}
+
+a {
+  text-decoration: none;
+  color: #e5e7eb;
+}
+
+.hero-section {
+  height: 300px;
+  background-color: #1f2937;
+  color: #e5e7eb;
+  display: flex;
+}
+
+.image-cards {
+  background-color: #fff;
+  height: 300px;
+}
+
+.quote {
+  background-color: #e5e7eb;
+  height: 300px;
+}
+
+.blockquote-text {
+  font-size: 36px;
+}
+
+.call-to-action {
+  height: 250px;
+}
+
+.sign-up-button {
+  background-color: #3882f6;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+footer {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0px;
 }
